@@ -1,0 +1,6 @@
+{
+  "name": "Elegance Studio Barbería",
+  "description": "Barbería studio y sistema de reservas de citas para corte, corte + barba y corte + mascarilla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
